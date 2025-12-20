@@ -1,5 +1,5 @@
 name: calorie_lens
-description: "Calorie Lens is a smart and user-friendly application designed to help users monitor their food intake, track calories, and manage their health goals."
+description: "NutriSnap is a smart and user-friendly application designed to help users monitor their food intake, track calories, and manage their health goals through intelligent photo recognition."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -48,6 +48,7 @@ dependencies:
   flutter_gemini: ^3.0.0
   timeago: ^3.7.0
   dartz: ^0.10.1
+  google_fonts: ^6.2.1
 
 dev_dependencies:
   flutter_test:

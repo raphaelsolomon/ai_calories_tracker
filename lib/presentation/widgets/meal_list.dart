@@ -5,6 +5,7 @@ import '../screens/meal_detail_screen.dart';
 import '../cubit/food_log_cubit.dart';
 import 'meal_list_item.dart';
 import 'package:timeago/timeago.dart' as timeago;
+
 class MealList extends StatelessWidget {
   final List<FoodItem> meals;
 
@@ -15,13 +16,14 @@ class MealList extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final sortedMeals = List.of(meals)..sort((a, b) => b.timestamp.compareTo(a.timestamp));
+    final sortedMeals = List.of(meals)
+      ..sort((a, b) => b.timestamp.compareTo(a.timestamp));
 
     return ListView.separated(
       shrinkWrap: true,
-      physics: NeverScrollableScrollPhysics(),
+      physics: const NeverScrollableScrollPhysics(),
       itemCount: sortedMeals.length,
-      separatorBuilder: (context, index) => SizedBox(height: 12),
+      separatorBuilder: (context, index) => const SizedBox(height: 4),
       itemBuilder: (context, index) {
         final meal = sortedMeals[index];
         return GestureDetector(
