@@ -1,0 +1,2 @@
+/Users/wazobia10/Downloads/ai_calorie_tracker-main/android/app/.cxx/Debug/134d2u5w/x86_64/CMakeFiles/edit_cache.dir
+/Users/wazobia10/Downloads/ai_calorie_tracker-main/android/app/.cxx/Debug/134d2u5w/x86_64/CMakeFiles/rebuild_cache.dir
